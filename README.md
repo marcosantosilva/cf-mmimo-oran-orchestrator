@@ -123,31 +123,3 @@ plotPaperResults
 
 The `Results_*/` and `Figs/` directories are produced by simulation runs
 and are intentionally gitignored.
-
-## Citing
-
-If you use this code in academic work, please cite the corresponding
-publication and the underlying massive-MIMO methodology textbook:
-
-```
-Marco Silva, José Santos, Marilia Curado, Chan-Tong Lam, and
-  Benjamin K. Ng. *SCENE: Serving cluster formation in cell-free
-  dynamic environments.* Internet of Things, 36:101873, 2026.
-  ISSN 2542-6605.
-  [DOI: 10.1016/j.iot.2026.101873](https://doi.org/10.1016/j.iot.2026.101873)
-```
-
-The `localScatteringR` routine is taken (with its original docstring
-and attribution) from the companion code of that book, distributed
-under GPLv2.
-
-## Authors
-
-Marco Silva (CISUC, University of Coimbra)
-
-## License
-
-This project is released under the **GNU General Public License v3.0**.
-See the [LICENSE](LICENSE) file for the full text. The choice of GPLv3
-is dictated by the GPLv2 license of `localScatteringR.m` from the
-Massive MIMO Networks book; GPLv3 is upward-compatible with GPLv2.
