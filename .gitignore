@@ -1,0 +1,34 @@
+# MATLAB
+*.asv
+*.mex*
+*.slxc
+slprj/
+octave-workspace
+
+# Generated simulation outputs
+Results/
+Results_*/
+Figs/
+Plots_Aggregated/
+Plots_Aggregated_PDF/
+missing_report/
+
+# .mat files anywhere except curated test fixtures under Grids/
+*.mat
+!Grids/*.mat
+
+# Stand-alone generated figures at the repo root
+/*.pdf
+/*.png
+/*.fig
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
